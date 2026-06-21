@@ -9,7 +9,7 @@ interface GraphCanvasProps {
   onNodeClick: (node: GraphNode) => void
 }
 
-const linkColors: Record<string, string> = { ref: '#475569', amend: '#2563EB', conflict: '#DC2626' }
+const linkColors: Record<string, string> = { ref: '#475569', amend: '#28385F', conflict: '#DC2626' }
 
 export function GraphCanvas({ searchQuery, filters, onNodeClick }: GraphCanvasProps) {
   const svgRef = useRef<SVGSVGElement>(null)
@@ -66,8 +66,8 @@ export function GraphCanvas({ searchQuery, filters, onNodeClick }: GraphCanvasPr
     nodesRef.current = g.append('g').selectAll<SVGCircleElement, GraphNode>('circle')
       .data(nodes).enter().append('circle')
       .attr('r', d => d.group === 'codex' ? 22 : 16)
-      .attr('fill', d => d.conflicts > 0 ? '#1E1B2E' : d.group === 'codex' ? '#1E3A5F' : '#2D5F8B')
-      .attr('stroke', d => d.conflicts > 0 ? '#DC2626' : d.group === 'codex' ? '#4B8BBE' : '#6BA3D6')
+      .attr('fill', d => d.conflicts > 0 ? '#1C2236' : d.group === 'codex' ? '#1E2A4A' : '#28385F')
+      .attr('stroke', d => d.conflicts > 0 ? '#DC2626' : d.group === 'codex' ? '#3D5080' : '#6A7BA0')
       .attr('stroke-width', d => d.conflicts > 0 ? 2.5 : 1.5)
       .style('filter', d => d.conflicts > 0 ? 'url(#glow)' : 'none')
       .style('cursor', 'pointer')

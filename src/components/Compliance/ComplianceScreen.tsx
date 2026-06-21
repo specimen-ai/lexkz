@@ -69,10 +69,10 @@ export function ComplianceScreen() {
         {state === 'loading' && (
           <div className="flex items-center justify-center h-full">
             <div className="flex flex-col items-center gap-5">
-              <Loader2 size={48} className="animate-spin text-[#1E3A5F]" />
+              <Loader2 size={48} className="animate-spin text-[#1E2A4A]" />
               <p className="text-sm font-medium text-gray-600">{steps[step]?.text}</p>
               <div className="w-60 h-1 bg-gray-200 rounded-full overflow-hidden">
-                <div className="h-full bg-gradient-to-r from-[#1E3A5F] to-[#2D5F8B] rounded-full transition-all duration-300"
+                <div className="h-full bg-gradient-to-r from-[#1E2A4A] to-[#28385F] rounded-full transition-all duration-300"
                   style={{ width: `${progress}%` }} />
               </div>
             </div>

@@ -28,14 +28,14 @@ export function UploadZone({ onSelectExample }: UploadZoneProps) {
       <label
         className={`flex flex-col items-center justify-center w-full py-16 px-8 border-2 border-dashed rounded-xl cursor-pointer transition-all ${
           isDragOver
-            ? 'border-[#2D5F8B] bg-[#EFF6FF]'
-            : 'border-gray-300 hover:border-[#2D5F8B] hover:bg-[#EFF6FF]/50'
+            ? 'border-[#28385F] bg-[#FBF6EA]'
+            : 'border-gray-300 hover:border-[#28385F] hover:bg-[#FBF6EA]/50'
         }`}
         onDragOver={(e) => { e.preventDefault(); setIsDragOver(true) }}
         onDragLeave={() => setIsDragOver(false)}
         onDrop={(e) => { e.preventDefault(); setIsDragOver(false) }}
       >
-        <Upload size={48} strokeWidth={1.5} className={`mb-4 ${isDragOver ? 'text-[#2D5F8B]' : 'text-gray-400'}`} />
+        <Upload size={48} strokeWidth={1.5} className={`mb-4 ${isDragOver ? 'text-[#28385F]' : 'text-gray-400'}`} />
         <span className="text-base font-semibold text-gray-700">Перетащите документ</span>
         <span className="text-[13px] text-gray-500 mt-1">или нажмите для выбора файла</span>
         <span className="text-xs text-gray-400 mt-3">PDF, DOCX, TXT</span>
@@ -49,10 +49,10 @@ export function UploadZone({ onSelectExample }: UploadZoneProps) {
             <button
               key={ex.type}
               onClick={() => onSelectExample(ex.type)}
-              className="flex items-center gap-3 w-full p-3.5 bg-white border border-gray-200 rounded-lg text-left hover:border-[#2D5F8B] hover:bg-[#EFF6FF]/30 transition-all group"
+              className="flex items-center gap-3 w-full p-3.5 bg-white border border-gray-200 rounded-lg text-left hover:border-[#28385F] hover:bg-[#FBF6EA]/30 transition-all group"
             >
-              <div className="shrink-0 w-10 h-10 rounded-lg bg-[#1E3A5F]/5 flex items-center justify-center group-hover:bg-[#1E3A5F]/10 transition-colors">
-                <ex.icon size={20} className="text-[#1E3A5F]" />
+              <div className="shrink-0 w-10 h-10 rounded-lg bg-[#1E2A4A]/5 flex items-center justify-center group-hover:bg-[#1E2A4A]/10 transition-colors">
+                <ex.icon size={20} className="text-[#1E2A4A]" />
               </div>
               <div>
                 <div className="text-[13px] font-medium text-gray-800">{ex.title}</div>

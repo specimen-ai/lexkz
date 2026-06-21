@@ -29,7 +29,7 @@ export function GraphScreen() {
             value={searchQuery}
             onChange={e => setSearchQuery(e.target.value)}
             placeholder="Поиск закона..."
-            className="pl-9 pr-3 py-2 w-[280px] border border-gray-200 rounded-full text-[13px] outline-none focus:border-[#2D5F8B] transition-colors"
+            className="pl-9 pr-3 py-2 w-[280px] border border-gray-200 rounded-full text-[13px] outline-none focus:border-[#28385F] transition-colors"
           />
         </div>
 
@@ -38,7 +38,7 @@ export function GraphScreen() {
             <button key={f.key} onClick={() => toggleFilter(f.key)}
               className={`flex items-center gap-1.5 px-3 py-1.5 rounded-full border text-[12px] font-medium transition-all ${
                 filters[f.key]
-                  ? 'border-[#2D5F8B] bg-[#EFF6FF] text-[#1E3A5F]'
+                  ? 'border-[#28385F] bg-[#FBF6EA] text-[#1E2A4A]'
                   : 'border-gray-200 text-gray-500'
               }`}>
               <span className={`w-2 h-2 rounded-full ${f.color}`} />
@@ -55,11 +55,11 @@ export function GraphScreen() {
       </div>
 
       {/* Graph */}
-      <div className="flex-1 bg-[#0B0E14] relative overflow-hidden">
+      <div className="flex-1 bg-[#0B0F1A] relative overflow-hidden">
         <GraphCanvas searchQuery={searchQuery} filters={filters} onNodeClick={setSelectedNode} />
 
         {/* Legend */}
-        <div className="absolute bottom-4 right-4 bg-[#0F1117]/85 backdrop-blur-sm rounded-lg p-3 z-10">
+        <div className="absolute bottom-4 right-4 bg-[#0E1322]/85 backdrop-blur-sm rounded-lg p-3 z-10">
           <div className="text-[11px] font-semibold text-gray-500 uppercase tracking-wider mb-2">Типы связей</div>
           <div className="flex flex-col gap-1.5">
             <div className="flex items-center gap-2 text-[11px] text-gray-400">

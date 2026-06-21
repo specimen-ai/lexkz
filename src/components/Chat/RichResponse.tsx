@@ -9,7 +9,7 @@ interface RichResponseProps {
 function Ref({ id, onClick }: { id: number; onClick: (id: number) => void }) {
   return (
     <button onClick={() => onClick(id)}
-      className="inline-flex items-center justify-center w-5 h-5 bg-[#3B82F6] text-white rounded text-[11px] font-semibold mx-0.5 align-middle hover:bg-[#1E3A5F] transition-colors cursor-pointer">
+      className="inline-flex items-center justify-center w-5 h-5 bg-[#C8973A] text-white rounded text-[11px] font-semibold mx-0.5 align-middle hover:bg-[#1E2A4A] transition-colors cursor-pointer">
       {id}
     </button>
   )
@@ -17,10 +17,10 @@ function Ref({ id, onClick }: { id: number; onClick: (id: number) => void }) {
 
 function Chip({ icon: Icon, text, tooltip }: { icon: typeof Scale; text: string; tooltip: string }) {
   return (
-    <div className="group relative inline-flex items-center gap-1.5 px-3 py-1.5 bg-white border border-gray-200 rounded-full text-xs font-medium cursor-pointer hover:border-[#2D5F8B] hover:bg-[#EFF6FF] hover:-translate-y-px hover:shadow-sm transition-all">
-      <Icon size={14} className="text-[#1E3A5F]" />
+    <div className="group relative inline-flex items-center gap-1.5 px-3 py-1.5 bg-white border border-gray-200 rounded-full text-xs font-medium cursor-pointer hover:border-[#28385F] hover:bg-[#FBF6EA] hover:-translate-y-px hover:shadow-sm transition-all">
+      <Icon size={14} className="text-[#1E2A4A]" />
       {text}
-      <div className="hidden group-hover:block absolute bottom-full left-1/2 -translate-x-1/2 mb-2 bg-[#0F1117] text-gray-200 px-3 py-1.5 rounded-md text-[11px] whitespace-nowrap z-50">
+      <div className="hidden group-hover:block absolute bottom-full left-1/2 -translate-x-1/2 mb-2 bg-[#0E1322] text-gray-200 px-3 py-1.5 rounded-md text-[11px] whitespace-nowrap z-50">
         {tooltip}
       </div>
     </div>
@@ -33,7 +33,7 @@ export function RichResponse({ onCitationClick }: RichResponseProps) {
   return (
     <div>
       {/* Summary */}
-      <div className="bg-gray-100 border-l-[3px] border-[#1E3A5F] rounded-r-lg p-3.5 my-3">
+      <div className="bg-gray-100 border-l-[3px] border-[#1E2A4A] rounded-r-lg p-3.5 my-3">
         <div className="flex items-center gap-1.5 text-[11px] font-semibold text-gray-500 uppercase tracking-wide mb-1.5">
           <FileText size={13} /> Найденный НПА
         </div>
@@ -44,7 +44,7 @@ export function RichResponse({ onCitationClick }: RichResponseProps) {
       </div>
 
       {/* Citation */}
-      <div className="bg-[#EFF6FF] border-l-[3px] border-[#3B82F6] rounded-r-lg p-3.5 my-3 font-mono text-[13px] leading-relaxed text-[#1E40AF]">
+      <div className="bg-[#FBF6EA] border-l-[3px] border-[#C8973A] rounded-r-lg p-3.5 my-3 font-mono text-[13px] leading-relaxed text-[#1E2A4A]">
         <strong>Ст. 159, п.3:</strong> «Розничная реализация алкогольной продукции запрещается в торговых объектах с 23 часов 00 минут до 08 часов 00 минут следующих суток, за исключением реализации в ресторанах, барах и кафе.»
       </div>
 
@@ -157,7 +157,7 @@ export function SecondResponse({ onCitationClick: _ }: RichResponseProps) {
         </table>
       </div>
 
-      <div className="bg-gray-100 border-l-[3px] border-[#1E3A5F] rounded-r-lg p-3.5 mt-4">
+      <div className="bg-gray-100 border-l-[3px] border-[#1E2A4A] rounded-r-lg p-3.5 mt-4">
         <div className="flex items-center gap-1.5 text-[11px] font-semibold text-gray-500 uppercase tracking-wide mb-1.5">
           <Lightbulb size={13} /> Вывод
         </div>

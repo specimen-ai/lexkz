@@ -87,7 +87,7 @@ export function ResultView({ sections, findings }: ResultViewProps) {
         <div className="flex flex-col gap-4">
           {sections.map(s => (
             <div key={s.id} ref={el => { refs.current[s.id] = el }}
-              className={`rounded-lg p-3.5 transition-all duration-300 ${highlightClass[s.highlight]} ${highlighted === s.id ? 'ring-2 ring-[#1E3A5F] ring-offset-2' : ''}`}>
+              className={`rounded-lg p-3.5 transition-all duration-300 ${highlightClass[s.highlight]} ${highlighted === s.id ? 'ring-2 ring-[#1E2A4A] ring-offset-2' : ''}`}>
               <h4 className="text-sm font-semibold mb-2">{s.title}</h4>
               <p className="text-[13px] leading-relaxed text-gray-700">{s.content}</p>
               {s.note && <p className={`text-xs italic mt-2 ${s.highlight === 'red' ? 'text-red-700' : 'text-amber-700'}`}>{s.note}</p>}

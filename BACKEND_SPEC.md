@@ -1,4 +1,4 @@
-# Backend Specification — LexKZ
+# Backend Specification — Aequa
 
 > ТЗ для бэкенда. Фронтенд (React + TS) уже готов и ожидает эти API.
 
