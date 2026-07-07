@@ -1,0 +1,66 @@
+/* ============================================================
+   Aequa — canonical design tokens (single source of truth)
+   Держится идентичной копией в обоих репо: aigaq (лендинг) и lexkz (приложение).
+   Референс: Specimen AI/Docs/Aequa - Design System v0.md
+   Framework-agnostic :root. Оба index.css должны ссылаться на эти
+   --aequa-* переменные, а не хардкодить hex, чтобы палитры не расходились.
+   ============================================================ */
+
+:root {
+  /* ---- Ink / Navy (структура, заголовки, кнопки) ---- */
+  --aequa-navy-700: #14203B;
+  --aequa-navy-600: #1E2A4A; /* primary */
+  --aequa-navy-500: #28385F;
+  --aequa-navy-400: #3D5080;
+  --aequa-navy-300: #8A97B5;
+
+  /* ---- Gold / Brass (signature-акцент) ----
+     ВНИМАНИЕ по контрасту на paper (#F4F0E6), WCAG:
+       gold-600 3.95 · gold-500 2.84 · gold-400 2.32  (порог AA обычного текста = 4.5)
+     Ни один не проходит AA для мелкого текста. Правило:
+       --aequa-gold-text (600) — ТОЛЬКО крупный текст / eyebrow / label, не body.
+       gold-500 — декоративный акцент, подчёркивания, НЕ текст на paper.
+       gold-400 — глиф § на navy-плашке и рамки citation, НЕ текст на paper. */
+  --aequa-gold-600: #9A6F1E; /* золото-текст (крупный/label) */
+  --aequa-gold-500: #B8862F; /* акцент/подчёркивание */
+  --aequa-gold-400: #C8973A; /* глиф §, рамка citation */
+  --aequa-gold-300: #DDB668; /* hover */
+  --aequa-gold-text: var(--aequa-gold-600);
+
+  /* ---- Paper / Surfaces (тёплый фон) ---- */
+  --aequa-paper: #F4F0E6;
+  --aequa-paper-2: #FBFAF6;
+  --aequa-paper-3: #ECE6D8;
+  --aequa-ink-wash: #14110A;
+
+  /* ---- Text (тёплый ink) ---- */
+  --aequa-text-900: #1A1612;
+  --aequa-text-700: #3A352B;
+  --aequa-text-500: #6A6248;
+  --aequa-text-400: #8A8268;
+
+  /* ---- Dark surfaces (сайдбар приложения) ---- */
+  --aequa-sidebar: #0E1322;
+  --aequa-sidebar-hover: #161B2A;
+  --aequa-sidebar-active: #1F2433;
+
+  /* ---- Семантика (НЕ перекрашивать в бренд) ---- */
+  --aequa-danger: #DC2626;
+  --aequa-danger-bg: #FEF2F2;
+  --aequa-warning: #D97706;
+  --aequa-warning-bg: #FFFBEB;
+  --aequa-success: #059669;
+  --aequa-success-bg: #ECFDF5;
+  --aequa-citation-bg: #FBF6EA;
+  --aequa-citation-border: var(--aequa-gold-400);
+
+  /* ---- Линии ---- */
+  --aequa-line: rgba(30, 42, 74, 0.16);
+  --aequa-line-soft: rgba(30, 42, 74, 0.09);
+  --aequa-line-strong: rgba(30, 42, 74, 0.30);
+
+  /* ---- Типографика ---- */
+  --aequa-font-serif: "Playfair Display", Georgia, serif;      /* заголовки/акцент */
+  --aequa-font-body: "Onest", "Inter", system-ui, sans-serif;  /* тело/UI (Onest лендинг, Inter приложение) */
+  --aequa-font-mono: "IBM Plex Mono", ui-monospace, monospace; /* labels/eyebrow uppercase, ls ~0.14em */
+}

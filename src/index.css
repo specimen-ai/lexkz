@@ -1,24 +1,30 @@
 @import "tailwindcss";
+@import "./aequa-tokens.css"; /* canonical brand tokens (--aequa-*), source of truth */
 
 @theme {
-  --color-primary: #1E2A4A;
-  --color-primary-light: #28385F;
-  --color-primary-hover: #14203B;
-  --color-sidebar: #0E1322;
-  --color-sidebar-hover: #161B2A;
-  --color-sidebar-active: #1F2433;
+  /* Значения идут из общего источника (aequa-tokens.css), тут только маппинг в Tailwind-утилиты */
+  --color-primary: var(--aequa-navy-600);
+  --color-primary-light: var(--aequa-navy-500);
+  --color-primary-hover: var(--aequa-navy-700);
+  --color-sidebar: var(--aequa-sidebar);
+  --color-sidebar-hover: var(--aequa-sidebar-hover);
+  --color-sidebar-active: var(--aequa-sidebar-active);
   --color-surface: #FFFFFF;
-  --color-danger: #DC2626;
-  --color-danger-bg: #FEF2F2;
-  --color-warning: #D97706;
-  --color-warning-bg: #FFFBEB;
-  --color-success: #059669;
-  --color-success-bg: #ECFDF5;
-  --color-info: #28385F;
-  --color-citation-bg: #FBF6EA;
-  --color-citation-border: #C8973A;
-  --font-sans: 'Inter', ui-sans-serif, system-ui, sans-serif;
-  --font-mono: 'IBM Plex Mono', ui-monospace, monospace;
+  --color-danger: var(--aequa-danger);
+  --color-danger-bg: var(--aequa-danger-bg);
+  --color-warning: var(--aequa-warning);
+  --color-warning-bg: var(--aequa-warning-bg);
+  --color-success: var(--aequa-success);
+  --color-success-bg: var(--aequa-success-bg);
+  --color-info: var(--aequa-navy-500);
+  --color-citation-bg: var(--aequa-citation-bg);
+  --color-citation-border: var(--aequa-citation-border);
+  /* Gold-палитра (signature-акцент, ранее в приложении отсутствовала) */
+  --color-gold: var(--aequa-gold-500);
+  --color-gold-text: var(--aequa-gold-text);
+  --color-gold-glyph: var(--aequa-gold-400);
+  --font-sans: var(--aequa-font-body);
+  --font-mono: var(--aequa-font-mono);
 }
 
 @layer base {
